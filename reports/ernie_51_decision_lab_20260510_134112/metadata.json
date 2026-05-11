@@ -1,0 +1,7 @@
+{
+  "topic": "一家中国制造企业是否应该在 2026 年引入 AI 质检和预测性维护？",
+  "model": "ernie-5.1",
+  "base_url": "https://aistudio.baidu.com/llm/lmapi/v3",
+  "web_search": true,
+  "created_at": "2026-05-10T13:41:12"
+}
